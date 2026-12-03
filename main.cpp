@@ -34,18 +34,40 @@ void arithmetic_sum() {
     (void)total;
 }
 
+void pick_max() {
+    int a = 17, b = 42, c = 8;
+    int m = a;
+    if (b > m) m = b;
+    if (c > m) m = c;
+    (void)m;
+}
+
+void count_vowels() {
+    std::string text = "prism bridge";
+    int vowels = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        char ch = text[i];
+        if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') vowels += 1;
+    }
+    (void)vowels;
+}
+
 extern "C" int gentle_prism();
-extern "C" void hidden_harbor();
-extern "C" void frost_harbor();
-extern "C" void lucid_marble();
+extern "C" void serene_compass();
+extern "C" void noble_boulder();
+extern "C" void mellow_crescent();
+extern "C" void noble_spruce();
 
 int main() {
     xor_checksum();
     char_frequency();
     digit_sum();
     arithmetic_sum();
-    hidden_harbor();
-    frost_harbor();
-    lucid_marble();
+    pick_max();
+    count_vowels();
+    serene_compass();
+    noble_boulder();
+    mellow_crescent();
+    noble_spruce();
     return gentle_prism();
 }
